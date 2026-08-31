@@ -1,36 +1,24 @@
 ---
 layout: archive
-title: "Publications"
+title: "Preprints"
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<ol class="publication-list">
+  <li>
+    <p><strong>Arithmetic hypergeometric <i>D</i>-modules and exponential sums on reductive groups</strong><br>
+    Lei Fu, Xuanyou Li, and Chenhan Liu<br>
+    <a href="https://arxiv.org/abs/2608.00470">arXiv:2608.00470</a> (2026)</p>
+  </li>
+  <li>
+    <p><strong>Twisted Higgs bundles and coendoscopy</strong><br>
+    Michael Groechenig, Xuanyou Li, Dimitri Wyss, and Paul Ziegler<br>
+    <a href="https://arxiv.org/abs/2602.09706">arXiv:2602.09706</a> (2026)</p>
+  </li>
+  <li>
+    <p><strong>Hypergeometric <i>D</i>-modules and exponential sums for reductive groups</strong><br>
+    Lei Fu and Xuanyou Li<br>
+    <a href="https://arxiv.org/abs/2411.11215">arXiv:2411.11215</a> (2024; revised 2026)</p>
+  </li>
+</ol>
