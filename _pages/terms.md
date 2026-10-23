@@ -1,7 +1,7 @@
 ---
 permalink: /terms/
 title: "Terms and Privacy Policy"
-modified: 2016-06-06
+modified: 2026-10-23
 ---
 
 {% include base_path %}
@@ -9,31 +9,28 @@ modified: 2016-06-06
 
 ## Privacy Policy
 
-The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
+This policy describes the privacy-relevant features currently used by this academic website. Last reviewed: October 23, 2026.
 
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+### Hosting and Log Files
 
-### Log Files
+This website is hosted on GitHub Pages. [GitHub's documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) states that visitors' IP addresses are logged and stored for security purposes, whether or not visitors are signed in to GitHub. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for GitHub's data practices. Disabling website analytics does not disable hosting or infrastructure logs.
 
-Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:
+### Analytics and Comments
 
-* Internet Protocol addresses (IP)
-* Types of browser
-* Internet Service Provider (ISP)
-* Date and time stamp
-* Referring and exit pages
-* Number of clicks
+The site's Google Analytics integration and third-party commenting integrations, including Disqus, are not enabled. The site does not load Google Analytics or Disqus scripts through these integrations.
 
-All of this information is not linked to anything that is personally identifiable.
+### Browser Storage
 
-### Cookies and Web Beacons
+The theme switcher stores your light or dark theme preference in your browser's local storage under the key `theme`. You can remove this preference by clearing this site's data in your browser. This local preference is separate from any data processed by hosting or third-party resource providers.
 
-When you visit this site "convenience" cookies are stored on your computer when you submit a comment to help you log in faster to [Disqus](https://disqus.com) the next time you leave a comment.
+### Third-Party Resources and Links
 
-Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.
+Pages load MathJax for mathematical notation and Academicons styles and fonts from jsDelivr. Pages containing Mermaid diagrams or Plotly charts can also load those libraries from jsDelivr. Some pages load emoji images from GitHub's asset servers. The talk map references Leaflet resources from unpkg and map tiles from Esri/ArcGIS.
 
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
+Requests for external resources disclose connection information, such as your IP address and request headers, to the resource provider. Their processing is governed by their own policies; see the [jsDelivr Privacy Policy](https://www.jsdelivr.com/terms/privacy-policy) and [Esri Privacy Statement](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement).
 
-#### Google Analytics
+Links to papers and other external websites take you to services with their own privacy practices. You can use your browser settings to manage cookies, site storage, and third-party requests; blocking resources may affect mathematical notation, icons, charts, or maps.
 
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](https://www.google.com/analytics/learn/privacy.html).
+### Contact
+
+For questions about this website's privacy information, please use the [email address on the homepage]({{ base_path }}/#contact).

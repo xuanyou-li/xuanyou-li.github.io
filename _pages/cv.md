@@ -19,9 +19,10 @@ Arithmetic geometry, especially the Langlands program and arithmetic intersectio
 
 ## Preprints
 
-1. Lei Fu, Xuanyou Li, and Chenhan Liu, **"Arithmetic hypergeometric D-modules and exponential sums on reductive groups,"** [arXiv:2608.00470](https://arxiv.org/abs/2608.00470).
-2. Michael Groechenig, Xuanyou Li, Dimitri Wyss, and Paul Ziegler, **"Twisted Higgs bundles and coendoscopy,"** [arXiv:2602.09706](https://arxiv.org/abs/2602.09706).
-3. Lei Fu and Xuanyou Li, **"Hypergeometric D-modules and exponential sums for reductive groups,"** [arXiv:2411.11215](https://arxiv.org/abs/2411.11215).
+1. Xuanyou Li, **"On the arithmetic Siegel–Weil formula for orthogonal Shimura varieties over a general totally real field,"** [arXiv:2610.31173](https://arxiv.org/abs/2610.31173).
+2. Lei Fu, Xuanyou Li, and Chenhan Liu, **"Arithmetic hypergeometric D-modules and exponential sums on reductive groups,"** [arXiv:2608.00470](https://arxiv.org/abs/2608.00470).
+3. Michael Groechenig, Xuanyou Li, Dimitri Wyss, and Paul Ziegler, **"Twisted Higgs bundles and coendoscopy,"** [arXiv:2602.09706](https://arxiv.org/abs/2602.09706).
+4. Lei Fu and Xuanyou Li, **"Hypergeometric D-modules and exponential sums for reductive groups,"** [arXiv:2411.11215](https://arxiv.org/abs/2411.11215).
 
 ## Contact
 

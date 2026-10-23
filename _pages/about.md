@@ -16,15 +16,19 @@ My research interests lie in arithmetic geometry, with a particular focus on the
 
 ## Preprints
 
-1. **Arithmetic hypergeometric D-modules and exponential sums on reductive groups**  
+1. **On the arithmetic Siegel–Weil formula for orthogonal Shimura varieties over a general totally real field**  
+   Xuanyou Li.  
+   [arXiv:2610.31173](https://arxiv.org/abs/2610.31173)
+
+2. **Arithmetic hypergeometric D-modules and exponential sums on reductive groups**  
    Lei Fu, Xuanyou Li, and Chenhan Liu.  
    [arXiv:2608.00470](https://arxiv.org/abs/2608.00470)
 
-2. **Twisted Higgs bundles and coendoscopy**  
+3. **Twisted Higgs bundles and coendoscopy**  
    Michael Groechenig, Xuanyou Li, Dimitri Wyss, and Paul Ziegler.  
    [arXiv:2602.09706](https://arxiv.org/abs/2602.09706)
 
-3. **Hypergeometric D-modules and exponential sums for reductive groups**  
+4. **Hypergeometric D-modules and exponential sums for reductive groups**  
    Lei Fu and Xuanyou Li.  
    [arXiv:2411.11215](https://arxiv.org/abs/2411.11215)
 
