@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Xuanyou Li"
+title: "Xuanyou Li 李宣佑"
 excerpt: "Academic homepage of Xuanyou Li, a mathematics Ph.D. student at Tsinghua University."
 author_profile: true
 redirect_from:
@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am pursuing a Ph.D. in Mathematics at Tsinghua University under the supervision of Professor Yichao Tian. I received my bachelor's degree in Mathematics from Tsinghua University in 2025.
+I am pursuing a Ph.D. in Mathematics at Tsinghua University under the supervision of Professor Yichao Tian. I received my bachelor's degree in Mathematics from Tsinghua University in 2025, under the supervision of Professor Yihang Zhu.
 
 ## Research interests
 
