@@ -18,7 +18,7 @@ My research interests lie in arithmetic geometry, with a particular focus on the
 
 1. **On the arithmetic Siegel–Weil formula for orthogonal Shimura varieties over a general totally real field**  
    Xuanyou Li.  
-   [arXiv:2610.31173](https://arxiv.org/abs/2610.31173)
+   [arXiv:2610.31173](https://arxiv.org/abs/2610.31173) · [Latest version (PDF)]({{ '/papers/orth-semi_global.pdf' | relative_url }})
 
 2. **Arithmetic hypergeometric D-modules and exponential sums on reductive groups**  
    Lei Fu, Xuanyou Li, and Chenhan Liu.  
