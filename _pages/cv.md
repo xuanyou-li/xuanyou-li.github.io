@@ -12,6 +12,7 @@ redirect_from:
 - **Ph.D. in Mathematics**, Tsinghua University, September 2025-present  
   Advisor: Professor Yichao Tian
 - **B.S. in Mathematics**, Tsinghua University, September 2021-June 2025
+  Advisor: Professor Yihang Zhu
 
 ## Research interests
 
