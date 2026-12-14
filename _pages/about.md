@@ -37,6 +37,7 @@ My research interests lie in arithmetic geometry, with a particular focus on the
 - **Ph.D. in Mathematics**, Tsinghua University, 2025-present  
   Advisor: Professor Yichao Tian
 - **B.S. in Mathematics**, Tsinghua University, 2021-2025
+  Advisor: Professor Yihang Zhu
 
 ## Contact
 
